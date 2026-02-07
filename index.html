@@ -1,0 +1,110 @@
+<!-- to create a comment, ctrl + / -->
+<!-- to create boiler plate "html" + tab -->
+
+<!-- does not automatically apply changes, 
+ctrl + s, then refresh on page -->
+
+<!-- on bash may auto-complete, just type first few letters ng file/folder then tab -->
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Aaron | Web Developer Portfolio</title>
+
+	<!-- links the css file here so that yung designing sa .css file na gagawin -->
+	<link rel="stylesheet" type="text/css" href="index.css">
+
+	<!-- google font -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+	<!-- bootstrap -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body>
+
+	<!-- tags are inside the gt and lt symbols -->
+	<!-- purple = attributes -->
+	<!-- class names can be repeated -->
+	<!-- id is unique -->
+	<!-- yung nasa loob ng class and id(green) can be personalized (dapat understandable yung label niya) -->
+
+	<div class="container-fluid">
+
+		<!-- 	mt - margin top (5) is a value (from 1-5)
+				m - adds margin to all sides
+				mb - adds margin to all		
+				ms - s = start (left)
+				me - e = end (right)
+
+				may padding din
+				pt
+				p
+				pb
+				ps
+				pe	
+		 -->
+		<section class="text-center mt-5" id="landing">
+			<!-- header -->
+			<h1>Full Stack Web Developer</h1>
+			<!-- paragraph -->
+			<p>Hi! My name is Aaron and I love building things from scratch. I like trains!</p>
+			
+			<!-- image by just tabbing img | image tag -->
+			<!-- img-fluid - prevent images from overflowing -->
+			<img src="images/profile.png" id="profile" class="img-fluid">
+
+			<!-- anchor -->
+			<!-- mailto: parameter that specifies the email address of the receipient -->
+			<!-- btn -makes an anchor into a button, then btn success is the color -->
+			
+			<!-- 
+			btn-lg
+			btn-success
+			may other options pa to mga to
+			 -->
+			<a href="mailto:aaronlaher@gmail.com" class="btn btn-success btn-lg mt-3">Let's work together</a>
+		</section>
+	</div>
+	<!-- fixed-bottom - it puts the element fixed at the bottom (literally) -->
+	<footer class="fixed-bottom">
+		<!-- anchor tag is clickable
+			href naman is kung saan dadalhin yung user when something is clicked
+		 -->
+
+		<a href="https://zuitt.co/?referral=2402-org-ali" target="blank">
+			<i class="fa-solid fa-fish-fins"></i>
+		</a>
+		
+		<a href="https://www.facebook.com/zuitttechcareer" target="blank">
+			<i class="fa-brands fa-facebook"></i>
+		</a>
+
+		<a href="https://twitter.com/zuittco" target="blank">
+			<i class="fa-brands fa-x-twitter"></i>
+		</a>
+
+		<a href="https://www.instagram.com/zuitt_co/" target="blank">
+			<i class="fa-brands fa-instagram"></i>
+		</a>
+
+		<a href="https://www.tiktok.com/@zuittco" target="blank">
+			<i class="fa-brands fa-tiktok"></i>
+		</a>
+
+		<a href="https://www.youtube.com/@ZuittCo" target="blank">
+			<i class="fa-brands fa-youtube"></i>
+		</a>
+	</footer>
+
+
+
+<!-- Script tags are done at the bottom of body-->
+	<script src="https://kit.fontawesome.com/7b71a28599.js" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+</body>
+</html>
